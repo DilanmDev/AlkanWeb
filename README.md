@@ -6,7 +6,7 @@ Proyecto desarrollado en el marco de la **Etapa Productiva del SENA** (Tecnolog�
 
 ---
 
-## 📌 Información General del Proyecto
+## Información General del Proyecto
 
 - **Razón Social:** Taller Industrial Alkan S.A.S. (NIT: 900.882.264-6)
 - **Sector:** Metalmecánica pesada, mecanizado de precisión, soldadura calificada y servicios técnicos en sitio para los sectores industrial y agroindustrial.
@@ -19,7 +19,7 @@ Proyecto desarrollado en el marco de la **Etapa Productiva del SENA** (Tecnolog�
 
 ---
 
-## 📂 Estructura Oficial del Repositorio
+## Estructura Oficial del Repositorio
 
 ```text
 AlkanWeb/
@@ -47,7 +47,7 @@ AlkanWeb/
 
 ---
 
-## 🛠️ Stack Tecnológico y Arquitectura
+## Stack Tecnológico y Arquitectura
 
 El proyecto está diseñado bajo una arquitectura web **estática de alto rendimiento (Zero Cold-Start)**, garantizando disponibilidad 24/7 sin caídas de servidores ni demoras en la carga:
 
@@ -62,7 +62,7 @@ El proyecto está diseñado bajo una arquitectura web **estática de alto rendim
 
 ---
 
-## 📋 Módulo de Cotización Técnica y Seguridad
+## Módulo de Cotización Técnica y Seguridad
 
 El formulario de cotización en `vistas/servicios.html` implementa estándares de nivel de producción:
 
@@ -77,7 +77,7 @@ El formulario de cotización en `vistas/servicios.html` implementa estándares d
 
 ---
 
-## 🚀 Despliegue y Ejecución Local
+## Despliegue y Ejecución Local
 
 ### Previsualización Local
 No se requieren dependencias pesadas de Node.js ni bases de datos locales:
@@ -93,8 +93,9 @@ El repositorio está integrado con **Render** como un *Static Site*. Todo commit
 
 ---
 
-## ⚖️ Marco Legal y Normativo
+## Marco Legal y Normativo
 
 - **Ley 1581 de 2012 y Decreto 1377 de 2013:** Política integral de protección y tratamiento de datos personales disponible en `vistas/politica-datos.html`.
 - **Ley 527 de 1999:** Validez y eficacia de mensajes de datos y comercio electrónico en Colombia.
 - **Resolución 4272 de 2021:** Especificación y acreditación de personal calificado en trabajo seguro en alturas para paradas de planta y montajes industriales.
+ 
