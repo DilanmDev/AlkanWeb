@@ -83,7 +83,7 @@ El formulario de cotización en `vistas/servicios.html` implementa estándares d
 No se requieren dependencias pesadas de Node.js ni bases de datos locales:
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/dilanmh066-ux/AlkanWeb.git
+   git clone https://github.com/Dilanmdev/AlkanWeb.git
    cd AlkanWeb
    ```
 2. Abrir cualquier archivo de la carpeta `vistas/` (`index.html`, `servicios.html`, etc.) directamente en el navegador, o mediante la extensión **Live Server** de VS Code.
